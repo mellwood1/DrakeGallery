@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    /* your image */
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-image: url("../images/background.jpg");
+    background-color: rgba(0, 0, 0, 0.5);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    min-height: 100vh;
+}
+
+.header {
+    text-align: center;
+    padding: 50px 20px;
+    
+    background-size: cover;
+    background-position: center;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.header h2 {
+    font-size: 40px;
+    color: white;
+    text-shadow: 2px 2px 8px black;
+    margin-top: 10px;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+.header img {
+    width: 100px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+
+.footer {
+    background-image: url("../images/header-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    font-size: 14px;
+}
+
+/* container spacing */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 150px));
+  gap: 10px;
+  padding: 20px;
+  justify-content: center;
+}
+
+/* actual image sizing control */
+.container img {
+  width: 100%;
+  height: auto;
+
+  margin-bottom: 12px;
+
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+/* hover effect */
+.container img:hover {
+  transform: scale(1.03);
+}
+
+
+#cornerBtn {
+    display: none;
+    /* hidden by default */
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 99;
+
+    font-size: 16px;
+    border: none;
+    outline: none;
+
+    background-color: black;
+    color: white;
+    cursor: pointer;
+
+    padding: 12px 18px;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    transition: 0.3s;
+}
+
+#cornerBtn:hover {
+    background-color: #555;
+    transform: scale(1.1);
+}
+
+
+/* Responsive layout - makes a two column-layout instead of four columns */
+@media screen and (max-width: 800px) {
+    .column {
+        flex: 50%;
+        max-width: 50%;
+    }
+}
+
+/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+    .column {
+        flex: 100%;
+        max-width: 100%;
+    }
+
+    .column img {
+        max-width: 100%;
+    }
+}
